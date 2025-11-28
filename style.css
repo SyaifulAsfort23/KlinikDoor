@@ -1,0 +1,40 @@
+* {
+    transition: 0.3s;
+}
+
+#sidebar {
+    width: 220px;
+    min-height: 100vh;
+}
+
+.nav-link.active {
+    background: white;
+    color: green !important;
+    font-weight: bold;
+    border-radius: 6px;
+}
+
+.nav-link:hover {
+    background: rgba(255,255,255,0.3);
+}
+
+table {
+    animation: fade 0.5s ease-in-out;
+}
+
+/* Animasi */
+@keyframes fade {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    #sidebar {
+        position: absolute;
+        left: -220px;
+    }
+    #sidebar.show {
+        left: 0;
+    }
+}
